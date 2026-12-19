@@ -1,0 +1,15 @@
+PASS commutator 330 exact QQ[x] identities
+PASS k n d 6 2 8 sum weights 6 partial sums 729 max-root 0.0 min slack -0.0
+PASS k n d 6 2 8 sum weights 10 partial sums 729 max-root 0.0 min slack -0.0
+PASS k n d 5 4 5 sum weights 5 partial sums 3125 max-root 1.38962214 min slack -0.0
+PASS k n d 5 4 5 sum weights 15 partial sums 3125 max-root 4.30328298 min slack -0.0
+PASS k n d 4 5 3 sum weights 4 partial sums 1296 max-root 1.38339865 min slack -0.0
+PASS k n d 4 5 3 sum weights 12 partial sums 1296 max-root 3.43695825 min slack -0.0
+PASS k n d 6 3 8 sum weights 6 partial sums 4096 max-root 1.68758463 min slack -0.0
+PASS k n d 6 3 8 sum weights 16 partial sums 4096 max-root 4.03427083 min slack -0.0
+PASS k n d 5 4 12 sum weights 5 partial sums 3125 max-root 1.28167342 min slack 0
+PASS k n d 5 4 12 sum weights 15 partial sums 3125 max-root 3.34614969 min slack 0
+PASS k n d 4 7 7 sum weights 4 partial sums 4096 max-root 1.29701251 min slack -0.0
+PASS k n d 4 7 7 sum weights 12 partial sums 4096 max-root 3.51940722 min slack -0.0
+PASS k n d 3 8 4 sum weights 3 partial sums 729 max-root 0.78834557 min slack 0
+PASS k n d 3 8 4 sum weights 7 partial sums 729 max-root 1.56523785 min slack -0.0
